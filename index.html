@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JS Chess</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <div class="box">
+        <div id="num"></div>
+    </div>
+    <div id="line">
+        <br>
+    </div>
+
+    <script>
+        for (let i = 1; i <= 4; i++) {
+            for (let j = 1; j <= 8; j++) {
+                if (j % 2 == 0) {
+                    document.getElementById("num").innerHTML += `<div class="white"> </div>`;
+                }
+                else {
+                    document.getElementById("num").innerHTML += `<div class="black"> </div>`;
+                }
+                if (j == 8) {
+                    document.getElementById("line").innerHTML += `<br>`;
+                }
+            }
+
+            for (let j = 1; j <= 8; j++) {
+                if (j % 2 == 0) {
+                    document.getElementById("num").innerHTML += `<div class="black"> </div>`;
+                }
+                else {
+                    document.getElementById("num").innerHTML += `<div class="white"> </div>`;
+                }
+                if (j == 8) {
+                    document.getElementById("line").innerHTML += `<br>`;
+                }
+            }
+        }
+    </script>
+
+</body>
+</html>
